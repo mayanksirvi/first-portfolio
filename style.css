@@ -322,3 +322,12 @@ nav ul li a:hover {
     background-color: white;
     transform: translateY(-4px);
 }
+
+/* Footer */
+
+footer {
+    background-color: #1e1e1e;
+    padding: 20px;
+    text-align: center;
+    color: #888888;
+}
