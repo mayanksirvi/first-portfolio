@@ -146,3 +146,47 @@ nav ul li a:hover {
     font-size: 18px;
     line-height: 1.8;
 }
+
+
+/* Skills Section */
+
+#skills {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+#skills h1 {
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.skills-container {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.skill-card {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 25px;
+    width: 220px;
+    transition: 0.3s;
+}
+
+.skill-card h2 {
+    color: #00bcd4;
+}
+
+.skill-card p {
+    color: #bbbbbb;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    border-color: #00bcd4;
+}
