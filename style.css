@@ -67,3 +67,53 @@ nav ul li a:hover {
     color: #00bcd4;
 }
 
+
+/* Home / Hero Section */
+
+#home {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Small introduction */
+#home h2 {
+    color: #00bcd4;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+/* Main heading */
+#home h1 {
+    font-size: 55px;
+    margin: 10px 0;
+}
+
+/* Description */
+#home p {
+    max-width: 600px;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Project Button */
+.project-btn {
+    display: inline-block;
+    background-color: #00bcd4;
+    color: #121212;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.project-btn:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
