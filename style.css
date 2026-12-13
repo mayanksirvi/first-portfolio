@@ -281,3 +281,44 @@ nav ul li a:hover {
     transform: translateY(-8px);
     border-color: #00bcd4;
 }
+
+
+/* Contact Section */
+
+#contact {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+#contact h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+#contact p {
+    color: #bbbbbb;
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.contact-links a {
+    text-decoration: none;
+    color: #121212;
+    background-color: #00bcd4;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    background-color: white;
+    transform: translateY(-4px);
+}
