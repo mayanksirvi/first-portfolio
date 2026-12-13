@@ -331,3 +331,84 @@ footer {
     text-align: center;
     color: #888888;
 }
+
+
+/* Responsive Design */
+
+/* Tablets */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #home h1 {
+        font-size: 38px;
+    }
+
+    #about h1,
+    #skills h1,
+    #projects h1,
+    #contact h1 {
+        font-size: 32px;
+    }
+
+    .skill-card {
+        width: 200px;
+    }
+
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    #home {
+        padding: 50px 15px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    #home h2 {
+        font-size: 18px;
+    }
+
+    #home p {
+        font-size: 16px;
+    }
+
+    .skill-card,
+    .project-card {
+        width: 100%;
+    }
+
+    .skills-container,
+    .projects-container {
+        padding: 0 10px;
+    }
+
+    #about,
+    #skills,
+    #projects,
+    #contact {
+        padding: 55px 15px;
+    }
+
+}
