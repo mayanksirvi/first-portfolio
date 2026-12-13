@@ -27,3 +27,43 @@ p {
     color: #bbbbbb;
     line-height: 1.6;
 }
+
+
+/* Navigation Bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #1e1e1e;
+}
+
+/* Logo */
+.logo {
+    color: #00bcd4;
+    font-size: 28px;
+    margin: 0;
+}
+
+/* Navigation Links */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Individual Links */
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+nav ul li a:hover {
+    color: #00bcd4;
+}
+
